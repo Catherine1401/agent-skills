@@ -31,5 +31,7 @@ skills:
     source: skills/test-driven-development
   sync:
     source: skills/sync
+  brst:
+    source: skills/brst
   quizz:
     source: skills/quizz
