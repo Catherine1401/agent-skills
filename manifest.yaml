@@ -35,3 +35,5 @@ skills:
     source: skills/brst
   quizz:
     source: skills/quizz
+  read-doc:
+    source: skills/read-doc
